@@ -214,7 +214,7 @@ function print_out_date
     set_color -b black
     set_color --bold
     echo -n '['
-    echo -n (date '+%m%d-%H:%M')
+    echo -n (date '+%y%m%d-%H:%M')
     echo -n ']'
     set_color normal
 end
