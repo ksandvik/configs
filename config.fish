@@ -3,7 +3,7 @@
 # GLOBAL
 set -gx TERM xterm-256color
 set -gx fish_term24bit 1.
-set -gx EDITOR code
+set -gx EDITOR zed
 set -gx BAT_THEME ansi
 set -gx fish_history fish
 
@@ -260,7 +260,7 @@ function mkcd
     cd $argv
 end
 
-# z to dir and open it with code
+# z to dir and open it with $EDITOR
 function zo
     z $argv
     $EDITOR .
