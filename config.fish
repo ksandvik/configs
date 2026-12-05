@@ -54,7 +54,7 @@ abbr -a m make
 abbr -a mi 'make install'
 abbr -a mr 'make run'
 abbr -a el 'ls -tt | sed 1q | xargs $EDITOR'
-abbr -a today 'date '+%Y-%m-%d''
+abbr -a today 'date '+%y-%m-%d''
 abbr -a ri 'rg -i '
 abbr -a ytaudio 'youtube-dl -x --audio-format mp3 --prefer-ffmpeg "'
 abbr -a pretty 'npx prettier -l --cache --write . | grep -v cached'
@@ -213,9 +213,9 @@ function print_out_date
     set_color magenta
     set_color -b black
     set_color --bold
-    echo -n '['
+    echo -n ' '
     echo -n (date '+%y%m%d-%H:%M')
-    echo -n ']'
+    echo -n ' '
     set_color normal
 end
 
